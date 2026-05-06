@@ -6,7 +6,7 @@ import ContactText from '@/components/sections/contact/ContactText';
 import FaqDouble from '@/components/sections/faq/FaqDouble';
 import FeatureCardTwentyEight from '@/components/sections/feature/FeatureCardTwentyEight';
 import FooterMedia from '@/components/sections/footer/FooterMedia';
-import HeroSplit from '@/components/sections/hero/HeroSplit';
+import HeroOverlay from '@/components/sections/hero/HeroOverlay';
 import MetricCardThree from '@/components/sections/metrics/MetricCardThree';
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
 import ProductCardThree from '@/components/sections/product/ProductCardThree';
@@ -44,9 +44,7 @@ export default function LandingPage() {
   </div>
 
   <div id="hero" data-section="hero">
-      <HeroSplit
-      background={{
-        variant: "glowing-orb"}}
+      <HeroOverlay
       title="We Turn Clicks Into Clients."
       description="Web design, SEO, lead generation, and automation for home services businesses. Scale your business, not your headcount."
       buttons={[
@@ -55,7 +53,6 @@ export default function LandingPage() {
         {
           text: "See Our Work",          href: "#what-we-build"},
       ]}
-      mediaAnimation="blur-reveal"
     />
   </div>
 
