@@ -9,7 +9,7 @@ import FooterMedia from '@/components/sections/footer/FooterMedia';
 import HeroSplit from '@/components/sections/hero/HeroSplit';
 import MetricCardThree from '@/components/sections/metrics/MetricCardThree';
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
-import ProductCardThree from '@/components/sections/product/ProductCardThree';
+import ProductCardFour from '@/components/sections/product/ProductCardFour';
 import { CheckCircle, Clock, Shield, TrendingUp, LayoutGrid, Search, Target, Settings, Zap, Users } from "lucide-react";
 
 export default function LandingPage() {
@@ -79,24 +79,15 @@ export default function LandingPage() {
   </div>
 
   <div id="animated-content" data-section="animated-content">
-      <ProductCardThree
-      animationType="scale-rotate"
+      <ProductCardFour
+      animationType="blur-reveal"
       textboxLayout="split-description"
       gridVariant="three-columns-all-equal-width"
       useInvertedBackground={true}
       products={[
-        {
-          id: "p1",          name: "Explainer Videos",          price: "Custom",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/explainer-video-creative-card-1778093971451-6aa1cd89.png?_wi=2"},
-        {
-          id: "p2",          name: "Motion Graphics",          price: "Custom",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/high-end-motion-graphics-preview-card-1778093981642-dac97fcf.png"},
-        {
-          id: "p3",          name: "Animated Ads",          price: "Custom",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/animated-social-reel-design-preview-1778093991270-3c876a2a.png"},
-        {
-          id: "p4",          name: "Social Reels",          price: "Custom",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/high-end-motion-graphics-preview-card-1778094001062-44cb0f17.png"},
-        {
-          id: "p5",          name: "Brand Loops",          price: "Custom",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/explainer-video-creative-card-1778094011794-a140fd14.png"},
-        {
-          id: "p6",          name: "Visual Data",          price: "Custom",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/animated-social-reel-design-preview-1778094021419-ead5ca15.png"},
+        { id: "p1", name: "Explainer Videos", price: "Custom", variant: "High Impact", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/explainer-video-creative-card-1778093971451-6aa1cd89.png?_wi=2" },
+        { id: "p2", name: "Motion Graphics", price: "Custom", variant: "High Detail", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/high-end-motion-graphics-preview-card-1778093981642-dac97fcf.png" },
+        { id: "p3", name: "Animated Ads", price: "Custom", variant: "Conversion Focused", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/animated-social-reel-design-preview-1778093991270-3c876a2a.png" },
       ]}
       title="AI-Powered Visual Content"
       description="Scroll-stopping animated content created from concept to final cut."
