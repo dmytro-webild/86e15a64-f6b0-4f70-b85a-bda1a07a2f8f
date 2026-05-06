@@ -48,7 +48,7 @@ export default function LandingPage() {
       title="We Turn Clicks Into Clients."
       description="Web design, SEO, lead generation, and automation for home services businesses. Scale your business, not your headcount."
       background={{ variant: "animated-grid" }}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/explainer-video-creative-card-1778093971451-6aa1cd89.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/explainer-video-creative-card-1778093971451-6aa1cd89.png?_wi=1"
       imageAlt="We Turn Clicks Into Clients"
       mediaAnimation="blur-reveal"
       buttons={[
@@ -92,7 +92,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       products={[
         {
-          id: "p1",          name: "Explainer Videos",          price: "Custom",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/explainer-video-creative-card-1778093971451-6aa1cd89.png"},
+          id: "p1",          name: "Explainer Videos",          price: "Custom",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/explainer-video-creative-card-1778093971451-6aa1cd89.png?_wi=2"},
         {
           id: "p2",          name: "Motion Graphics",          price: "Custom",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/high-end-motion-graphics-preview-card-1778093981642-dac97fcf.png"},
         {
