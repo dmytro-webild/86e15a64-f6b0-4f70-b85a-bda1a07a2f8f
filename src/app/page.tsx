@@ -48,7 +48,7 @@ export default function LandingPage() {
       title="We Turn Clicks Into Clients."
       description="Web design, SEO, lead generation, and automation for home services businesses. Scale your business, not your headcount."
       background={{ variant: "animated-grid" }}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/explainer-video-creative-card-1778093971451-6aa1cd89.png?_wi=1"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/uploaded-1778095594769-85ntgefo.jpg"
       imageAlt="We Turn Clicks Into Clients"
       mediaAnimation="blur-reveal"
       buttons={[
