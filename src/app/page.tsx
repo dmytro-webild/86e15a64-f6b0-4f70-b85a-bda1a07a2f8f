@@ -4,13 +4,13 @@ import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import ContactText from '@/components/sections/contact/ContactText';
 import FaqDouble from '@/components/sections/faq/FaqDouble';
-import FeatureCardTwentyEight from '@/components/sections/feature/FeatureCardTwentyEight';
+import FeatureHoverPattern from '@/components/sections/feature/featureHoverPattern/FeatureHoverPattern';
 import FooterMedia from '@/components/sections/footer/FooterMedia';
 import HeroSplit from '@/components/sections/hero/HeroSplit';
 import MetricCardThree from '@/components/sections/metrics/MetricCardThree';
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
 import ProductCardThree from '@/components/sections/product/ProductCardThree';
-import { CheckCircle, Clock, Shield, TrendingUp } from "lucide-react";
+import { CheckCircle, Clock, Shield, TrendingUp, LayoutGrid, Search, Target, Settings, Zap, Users } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -61,26 +61,20 @@ export default function LandingPage() {
   </div>
 
   <div id="what-we-build" data-section="what-we-build">
-      <FeatureCardTwentyEight
+      <FeatureHoverPattern
       animationType="slide-up"
       textboxLayout="split-description"
       useInvertedBackground={false}
-      features={[
-        {
-          id: "f1",          title: "Web Design",          subtitle: "High performance sites engineered for conversion.",          category: "Development",          value: "1"},
-        {
-          id: "f2",          title: "SEO & Rankings",          subtitle: "Dominate local searches with proven local strategies.",          category: "Growth",          value: "2"},
-        {
-          id: "f3",          title: "Lead Engine",          subtitle: "Capture every lead from calls to forms instantly.",          category: "Lead Gen",          value: "3"},
-        {
-          id: "f4",          title: "CRM & Booking",          subtitle: "Centralised systems to manage your clients.",          category: "Management",          value: "4"},
-        {
-          id: "f5",          title: "Automations",          subtitle: "Replace repetitive work with intelligent triggers.",          category: "Operations",          value: "5"},
-        {
-          id: "f6",          title: "Social Content",          subtitle: "Scroll-stopping animated social media assets.",          category: "Creative",          value: "6"},
-      ]}
       title="What We Build"
       description="End-to-end systems that replace repetitive work and compound in value."
+      features={[
+        { icon: LayoutGrid, title: "Web Design", description: "High performance sites engineered for conversion." },
+        { icon: Search, title: "SEO & Rankings", description: "Dominate local searches with proven local strategies." },
+        { icon: Target, title: "Lead Engine", description: "Capture every lead from calls to forms instantly." },
+        { icon: Settings, title: "CRM & Booking", description: "Centralised systems to manage your clients." },
+        { icon: Zap, title: "Automations", description: "Replace repetitive work with intelligent triggers." },
+        { icon: Users, title: "Social Content", description: "Scroll-stopping animated social media assets." },
+      ]}
     />
   </div>
 
