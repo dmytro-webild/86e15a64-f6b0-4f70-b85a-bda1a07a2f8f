@@ -6,7 +6,7 @@ import ContactText from '@/components/sections/contact/ContactText';
 import FaqDouble from '@/components/sections/faq/FaqDouble';
 import FeatureCardTwentyEight from '@/components/sections/feature/FeatureCardTwentyEight';
 import FooterMedia from '@/components/sections/footer/FooterMedia';
-import HeroOverlay from '@/components/sections/hero/HeroOverlay';
+import HeroSplit from '@/components/sections/hero/HeroSplit';
 import MetricCardThree from '@/components/sections/metrics/MetricCardThree';
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
 import ProductCardThree from '@/components/sections/product/ProductCardThree';
@@ -44,9 +44,13 @@ export default function LandingPage() {
   </div>
 
   <div id="hero" data-section="hero">
-      <HeroOverlay
+      <HeroSplit
       title="We Turn Clicks Into Clients."
       description="Web design, SEO, lead generation, and automation for home services businesses. Scale your business, not your headcount."
+      background={{ variant: "animated-grid" }}
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/explainer-video-creative-card-1778093971451-6aa1cd89.png"
+      imageAlt="We Turn Clicks Into Clients"
+      mediaAnimation="blur-reveal"
       buttons={[
         {
           text: "Book a Strategy Call",          href: "#contact"},
