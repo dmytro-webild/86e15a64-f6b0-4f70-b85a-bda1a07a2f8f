@@ -85,7 +85,7 @@ export default function LandingPage() {
       gridVariant="three-columns-all-equal-width"
       useInvertedBackground={true}
       products={[
-        { id: "p1", name: "Explainer Videos", price: "Custom", variant: "High Impact", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/explainer-video-creative-card-1778093971451-6aa1cd89.png?_wi=2" },
+        { id: "p1", name: "Explainer Videos", price: "Custom", variant: "High Impact", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/uploaded-1778166124147-fr8r5p45.jpg" },
         { id: "p2", name: "Motion Graphics", price: "Custom", variant: "High Detail", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/uploaded-1778165714976-4sw069rh.jpg" },
         { id: "p3", name: "Animated Ads", price: "Custom", variant: "Conversion Focused", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/uploaded-1778165714977-2vmfbtko.jpg" },
       ]}
