@@ -45,7 +45,7 @@ export default function LandingPage() {
 
   <div id="hero" data-section="hero">
       <HeroSplit
-      title="We Turn Clicks Into Clients."
+      title="Automation Agency."
       description="Web design, SEO, lead generation, and automation for home services businesses. Scale your business, not your headcount."
       background={{ variant: "animated-grid" }}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CzJFKgnJ7vK4pvwNDIZ7mVMaCe/uploaded-1778095594769-85ntgefo.jpg"
